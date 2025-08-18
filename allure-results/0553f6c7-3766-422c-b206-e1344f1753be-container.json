@@ -1,0 +1,35 @@
+{
+  "uuid": "0553f6c7-3766-422c-b206-e1344f1753be",
+  "name": "Default Suite",
+  "children": [
+    "31fc153a-a077-4e80-9f48-c8691188c622"
+  ],
+  "befores": [
+    {
+      "name": "BeforeSuite",
+      "status": "passed",
+      "stage": "finished",
+      "description": "",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1755494002034,
+      "stop": 1755494002040
+    }
+  ],
+  "afters": [
+    {
+      "name": "AfterSuite",
+      "status": "passed",
+      "stage": "finished",
+      "description": "",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1755494002218,
+      "stop": 1755494002219
+    }
+  ],
+  "start": 1755494002013,
+  "stop": 1755494002219
+}

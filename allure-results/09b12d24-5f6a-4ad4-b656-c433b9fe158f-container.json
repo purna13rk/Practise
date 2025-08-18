@@ -1,0 +1,24 @@
+{
+  "uuid": "09b12d24-5f6a-4ad4-b656-c433b9fe158f",
+  "name": "org.src.TestNG.TestNGAnnotations.AfterMethod",
+  "children": [
+    "e5c5ed2c-d9b8-4ba0-bbda-14ae24b4b0ae"
+  ],
+  "description": "",
+  "befores": [],
+  "afters": [
+    {
+      "name": "AfterMethod",
+      "status": "passed",
+      "stage": "finished",
+      "description": "",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1755494002197,
+      "stop": 1755494002197
+    }
+  ],
+  "start": 1755494002196,
+  "stop": 1755494002197
+}

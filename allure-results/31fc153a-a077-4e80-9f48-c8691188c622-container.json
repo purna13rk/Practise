@@ -1,0 +1,35 @@
+{
+  "uuid": "31fc153a-a077-4e80-9f48-c8691188c622",
+  "name": "Practise",
+  "children": [
+    "e5c5ed2c-d9b8-4ba0-bbda-14ae24b4b0ae"
+  ],
+  "befores": [
+    {
+      "name": "BeforeTest",
+      "status": "passed",
+      "stage": "finished",
+      "description": "",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1755494002050,
+      "stop": 1755494002050
+    }
+  ],
+  "afters": [
+    {
+      "name": "AfterTest",
+      "status": "passed",
+      "stage": "finished",
+      "description": "",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1755494002203,
+      "stop": 1755494002203
+    }
+  ],
+  "start": 1755494002046,
+  "stop": 1755494002203
+}

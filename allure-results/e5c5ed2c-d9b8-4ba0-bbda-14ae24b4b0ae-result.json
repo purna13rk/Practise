@@ -1,0 +1,61 @@
+{
+  "uuid": "e5c5ed2c-d9b8-4ba0-bbda-14ae24b4b0ae",
+  "historyId": "b0080b51f35d53415d6b27420e7a7a9f",
+  "fullName": "org.src.TestNG.TestNGAnnotations.Test",
+  "labels": [
+    {
+      "name": "package",
+      "value": "org.src.TestNG.TestNGAnnotations"
+    },
+    {
+      "name": "testClass",
+      "value": "org.src.TestNG.TestNGAnnotations"
+    },
+    {
+      "name": "testMethod",
+      "value": "Test"
+    },
+    {
+      "name": "parentSuite",
+      "value": "Default Suite"
+    },
+    {
+      "name": "suite",
+      "value": "Practise"
+    },
+    {
+      "name": "subSuite",
+      "value": "org.src.TestNG.TestNGAnnotations"
+    },
+    {
+      "name": "host",
+      "value": "M021HYDLAP016-Vandana"
+    },
+    {
+      "name": "thread",
+      "value": "29108@M021HYDLAP016-Vandana.main(1)"
+    },
+    {
+      "name": "framework",
+      "value": "testng"
+    },
+    {
+      "name": "language",
+      "value": "java"
+    }
+  ],
+  "links": [],
+  "name": "Test",
+  "status": "passed",
+  "statusDetails": {
+    "known": false,
+    "muted": false,
+    "flaky": false
+  },
+  "stage": "finished",
+  "steps": [],
+  "attachments": [],
+  "parameters": [],
+  "start": 1755494002185,
+  "stop": 1755494002190
+}

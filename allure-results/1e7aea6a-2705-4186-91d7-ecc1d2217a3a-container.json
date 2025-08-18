@@ -1,0 +1,24 @@
+{
+  "uuid": "1e7aea6a-2705-4186-91d7-ecc1d2217a3a",
+  "name": "org.src.TestNG.TestNGAnnotations.BeforeMethod",
+  "children": [
+    "9fbb18d9-64fd-421b-b712-55f95faacf70"
+  ],
+  "description": "",
+  "befores": [
+    {
+      "name": "BeforeMethod",
+      "status": "passed",
+      "stage": "finished",
+      "description": "",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1755493835779,
+      "stop": 1755493835779
+    }
+  ],
+  "afters": [],
+  "start": 1755493835779,
+  "stop": 1755493835779
+}

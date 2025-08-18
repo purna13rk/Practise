@@ -1,0 +1,23 @@
+{
+  "uuid": "60927b4d-04fd-478d-9cc4-6394f9bb1a96",
+  "name": "Default Suite",
+  "children": [
+    "d5c61b86-db8b-41bf-a5da-cdfd6161820b"
+  ],
+  "befores": [
+    {
+      "name": "BeforeSuite",
+      "status": "passed",
+      "stage": "finished",
+      "description": "",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1755493835733,
+      "stop": 1755493835740
+    }
+  ],
+  "afters": [],
+  "start": 1755493835713,
+  "stop": 1755493835941
+}
