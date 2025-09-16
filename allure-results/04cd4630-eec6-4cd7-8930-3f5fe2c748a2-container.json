@@ -1,1 +1,0 @@
-{"uuid":"04cd4630-eec6-4cd7-8930-3f5fe2c748a2","name":"org.src.TestNG.TestNGAnnotations","children":["92635df6-129d-4413-89c8-b1cb1b827a00"],"befores":[],"afters":[{"name":"AfterClass","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1755502165857,"stop":1755502165857}],"start":1755502165665,"stop":1755502165890}

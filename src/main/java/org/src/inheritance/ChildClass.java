@@ -8,5 +8,6 @@ public class ChildClass extends ParentClass {
         childClass.login();
         childClass.Register();
         misc.misPayment();
+
     }
 }
